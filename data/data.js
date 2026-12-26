@@ -1,6 +1,3 @@
-// 影视数据：直接在这里增删影片和集数
-// 每一集格式：
-// { num: 5, url: "https://v.lfthirtyto.com/202609/mixed.m3u8" }
 const MOVIES = [
   {
     id: 1,
@@ -143,19 +140,142 @@ const MOVIES = [
     ]
   },
   {
-    id: 11,
-    title: "龙鳞秘境",
-    category: "奇幻 / 探险",
-    year: 2026,
-    rating: "8.7",
-    desc: "古老秘境再次开启，龙鳞的光芒指引着未知的旅程。",
-    episodes: [
-      { num: 1, url: "https://example.com/01.m3u8" },
-      { num: 2, url: "https://example.com/02.m3u8" }
+    id:11,
+  title: "青岛往事",
+  category:"无",
+  year:2015,
+  rating:"9.2",
+  desc: "故事始于1903年的山东潍县，王满仓、陈天佑、夏德发三名少年在青岛结为异姓兄弟，合力赢得第一桶金后合开商行“德佑聚”。三人从白手起家到因利益反目，最终重新联手抗日 ；剧情以平民视角辐射青岛印染、纺织、金融等行业，串联开埠、德占、日占与抗战等时代节点",
+  episodes: [
+{ num:1, url: "https://api.apinangua.com/api/xigua/5816701/index.m3u7" },
+{ num:2, url: "https://api.apinangua.com/api/xigua/5816702/index.m3u8" },
+{ num:3, url: "https://api.apinangua.com/api/xigua/5816703/index.m3u8" },
+{ num:4, url: "https://api.apinangua.com/api/xigua/5816704/index.m3u8" },
+{ num:5, url: "https://api.apinangua.com/api/xigua/5816705/index.m3u8" },
+{ num:6, url: "https://api.apinangua.com/api/xigua/5816706/index.m3u8" },
+{ num:7, url: "https://api.apinangua.com/api/xigua/5816707/index.m3u8" },
+{ num:8, url: "https://api.apinangua.com/api/xigua/5816708/index.m3u8" },
+{ num:9, url: "https://api.apinangua.com/api/xigua/5816709/index.m3u8" },
+{ num:10, url: "https://api.apinangua.com/api/xigua/5816710/index.m3u8" },
+{ num:11, url: "https://api.apinangua.com/api/xigua/5816711/index.m3u8" },
+{ num:12, url: "https://api.apinangua.com/api/xigua/5816712/index.m3u8" },
+{ num:13, url: "https://api.apinangua.com/api/xigua/5816713/index.m3u8" },
+{ num:14, url: "https://api.apinangua.com/api/xigua/5816714/index.m3u8" },
+{ num:15, url: "https://api.apinangua.com/api/xigua/5816715/index.m3u8" },
+{ num:16, url: "https://api.apinangua.com/api/xigua/5816716/index.m3u8" },
+{ num:17, url: "https://api.apinangua.com/api/xigua/5816717/index.m3u8" },
+{ num:18, url: "https://api.apinangua.com/api/xigua/5816718/index.m3u8" },
+{ num:19, url: "https://api.apinangua.com/api/xigua/5816719/index.m3u8" },
+{ num:20, url: "https://api.apinangua.com/api/xigua/5816720/index.m3u8" },
+{ num:21, url: "https://api.apinangua.com/api/xigua/5816721/index.m3u8" },
+{ num:22, url: "https://api.apinangua.com/api/xigua/5816722/index.m3u8" },
+{ num:23, url: "https://api.apinangua.com/api/xigua/5816723/index.m3u8" },
+{ num:24, url: "https://api.apinangua.com/api/xigua/5816724/index.m3u8" },
+{ num:25, url: "https://api.apinangua.com/api/xigua/5816725/index.m3u8" },
+{ num:26, url: "https://api.apinangua.com/api/xigua/5816726/index.m3u8" },
+{ num:27, url: "https://api.apinangua.com/api/xigua/5816727/index.m3u8" },
+{ num:28, url: "https://api.apinangua.com/api/xigua/5816728/index.m3u8" },
+{ num:29, url: "https://api.apinangua.com/api/xigua/5816729/index.m3u8" },
+{ num:30, url: "https://api.apinangua.com/api/xigua/5816730/index.m3u8" },
+{ num:31, url: "https://api.apinangua.com/api/xigua/5816731/index.m3u8" },
+{ num:32, url: "https://api.apinangua.com/api/xigua/5816732/index.m3u8" },
+{ num:33, url: "https://api.apinangua.com/api/xigua/5816733/index.m3u8" },
+{ num:34, url: "https://api.apinangua.com/api/xigua/5816734/index.m3u8" },
+{ num:35, url: "https://api.apinangua.com/api/xigua/5816735/index.m3u8" },
+{ num:36, url: "https://api.apinangua.com/api/xigua/5816736/index.m3u8" },
+{ num:37, url: "https://api.apinangua.com/api/xigua/5816737/index.m3u8" },
+{ num:38, url: "https://api.apinangua.com/api/xigua/5816738/index.m3u8" },
+{ num:39, url: "https://api.apinangua.com/api/xigua/5816739/index.m3u8" },
+{ num:40, url: "https://api.apinangua.com/api/xigua/5816740/index.m3u8" }
     ]
   },
   {
-    id: 12,
+  id:12,
+  title: "岁月",
+  category:"无",
+  year:2007,
+  rating:"9.2",
+  desc: "该剧讲述了刚踏出校门的研究生梁致远在遭遇了工作与生活上一系列的困境和挣扎后，从一个有棱有角的知识分子蜕变成鹅卵石男人的故事",
+  episodes: [
+{ num:1, url: "https://api.apinangua.com/api/xigua/4643771/index.m3u8" },
+{ num:2, url: "https://api.apinangua.com/api/xigua/4643772/index.m3u8" },
+{ num:3, url: "https://api.apinangua.com/api/xigua/4643773/index.m3u8" },
+{ num:4, url: "https://api.apinangua.com/api/xigua/4643774/index.m3u8" },
+{ num:5, url: "https://api.apinangua.com/api/xigua/4643775/index.m3u8" },
+{ num:6, url: "https://api.apinangua.com/api/xigua/4643776/index.m3u8" },
+{ num:7, url: "https://api.apinangua.com/api/xigua/4643777/index.m3u8" },
+{ num:8, url: "https://api.apinangua.com/api/xigua/4643778/index.m3u8" },
+{ num:9, url: "https://api.apinangua.com/api/xigua/4643779/index.m3u8" },
+{ num:10, url: "https://api.apinangua.com/api/xigua/4643780/index.m3u8" },
+{ num:11, url: "https://api.apinangua.com/api/xigua/4643781/index.m3u8" },
+{ num:12, url: "https://api.apinangua.com/api/xigua/4643782/index.m3u8" },
+{ num:13, url: "https://api.apinangua.com/api/xigua/4643783/index.m3u8" },
+{ num:14, url: "https://api.apinangua.com/api/xigua/4643784/index.m3u8" },
+{ num:15, url: "https://api.apinangua.com/api/xigua/4643785/index.m3u8" },
+{ num:16, url: "https://api.apinangua.com/api/xigua/4643786/index.m3u8" },
+{ num:17, url: "https://api.apinangua.com/api/xigua/4643787/index.m3u8" },
+{ num:18, url: "https://api.apinangua.com/api/xigua/4643788/index.m3u8" },
+{ num:19, url: "https://api.apinangua.com/api/xigua/4643789/index.m3u8" },
+{ num:20, url: "https://api.apinangua.com/api/xigua/4643790/index.m3u8" },
+{ num:21, url: "https://api.apinangua.com/api/xigua/4643791/index.m3u8" },
+{ num:22, url: "https://api.apinangua.com/api/xigua/4643792/index.m3u8" },
+{ num:23, url: "https://api.apinangua.com/api/xigua/4643793/index.m3u8" }
+
+
+    ]
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    id: 1000,
     title: "苍穹之约",
     category: "仙侠 / 爱情",
     year: 2026,
