@@ -11,4 +11,4 @@ window.MOVIE_DATA_0001 = {
     { num: 3, url: "https://example.com/03.m3u8" }
   ]
 };
-//（注：内容由AI生成）
+
