@@ -43,9 +43,9 @@ const MOVIES = [
 { num:34, url: "https://api.apinangua.com/api/xigua/5148909/index.m3u8" }
     ]
   },
-   {
+  {
     id: 2,
-    title: "电影",
+    title: "电影大全",
     category: "大全",
     year: 2026,
     rating: "8.9",
@@ -88,15 +88,53 @@ const MOVIES = [
     ]
   },
   {
-    id: 3,
-    title: "暗夜追光",
-    category: "动作 / 犯罪",
-    year: 2026,
-    rating: "8.7",
-    desc: "城市陷入黑暗，追光者在危险与真相之间寻找唯一出口。",
-    episodes: [
-      { num: 1, url: "https://example.com/01.m3u8" },
-      { num: 2, url: "https://example.com/02.m3u8" }
+  id:3,
+  title: "超级飞侠",
+  category:"无",
+  year:3000,
+  rating:"9.2",
+  desc: "该动画以飞机机器人乐迪为主角，讲述其与“超级飞侠”团队环游世界运送包裹并帮助儿童解决问题的故事，通过电能升级、合体技能等模式展现团队协作与创新思维",
+  episodes: [
+{ num:"飞侠15季01", url: "https://api.apinangua.com/api/xigua/13395152/index.m3u8" },
+{ num:"飞侠15季02", url: "https://api.apinangua.com/api/xigua/13395153/index.m3u8" },
+{ num:"飞侠15季03", url: "https://api.apinangua.com/api/xigua/13395154/index.m3u8" },
+{ num:"飞侠15季04", url: "https://api.apinangua.com/api/xigua/13395155/index.m3u8" },
+{ num:"飞侠15季05", url: "https://api.apinangua.com/api/xigua/13395156/index.m3u8" },
+{ num:"飞侠15季06", url: "https://api.apinangua.com/api/xigua/13395157/index.m3u8" },
+{ num:"飞侠15季07", url: "https://api.apinangua.com/api/xigua/13395158/index.m3u8" },
+{ num:"飞侠15季08", url: "https://api.apinangua.com/api/xigua/13395159/index.m3u8" },
+{ num:"飞侠15季09", url: "https://api.apinangua.com/api/xigua/13395160/index.m3u8" },
+{ num:"飞侠15季10", url: "https://api.apinangua.com/api/xigua/13395161/index.m3u8" },
+{ num:"飞侠15季11", url: "https://api.apinangua.com/api/xigua/13395162/index.m3u8" },
+{ num:"飞侠15季12", url: "https://api.apinangua.com/api/xigua/13395163/index.m3u8" },
+{ num:"飞侠15季13", url: "https://api.apinangua.com/api/xigua/13395164/index.m3u8" },
+{ num:"飞侠15季14", url: "https://api.apinangua.com/api/xigua/13395165/index.m3u8" },
+{ num:"飞侠15季15", url: "https://api.apinangua.com/api/xigua/13395166/index.m3u8" },
+{ num:"飞侠15季16", url: "https://api.apinangua.com/api/xigua/13395167/index.m3u8" },
+{ num:"飞侠15季17", url: "https://api.apinangua.com/api/xigua/13395168/index.m3u8" },
+{ num:"飞侠15季18", url: "https://api.apinangua.com/api/xigua/13395169/index.m3u8" },
+{ num:"飞侠15季19", url: "https://api.apinangua.com/api/xigua/13395170/index.m3u8" },
+{ num:"飞侠15季20", url: "https://api.apinangua.com/api/xigua/13395171/index.m3u8" },
+{ num:"飞侠16季01", url: "https://api.apinangua.com/api/xigua/13395132/index.m3u8" },
+{ num:"飞侠16季02", url: "https://api.apinangua.com/api/xigua/13395133/index.m3u8" },
+{ num:"飞侠16季03", url: "https://api.apinangua.com/api/xigua/13395134/index.m3u8" },
+{ num:"飞侠16季04", url: "https://api.apinangua.com/api/xigua/13395135/index.m3u8" },
+{ num:"飞侠16季05", url: "https://api.apinangua.com/api/xigua/13395136/index.m3u8" },
+{ num:"飞侠16季06", url: "https://api.apinangua.com/api/xigua/13395137/index.m3u8" },
+{ num:"飞侠16季07", url: "https://api.apinangua.com/api/xigua/13395138/index.m3u8" },
+{ num:"飞侠16季08", url: "https://api.apinangua.com/api/xigua/13395139/index.m3u8" },
+{ num:"飞侠16季09", url: "https://api.apinangua.com/api/xigua/13395140/index.m3u8" },
+{ num:"飞侠16季10", url: "https://api.apinangua.com/api/xigua/13395141/index.m3u8" },
+{ num:"飞侠16季11", url: "https://api.apinangua.com/api/xigua/13395142/index.m3u8" },
+{ num:"飞侠16季12", url: "https://api.apinangua.com/api/xigua/13395143/index.m3u8" },
+{ num:"飞侠16季13", url: "https://api.apinangua.com/api/xigua/13395144/index.m3u8" },
+{ num:"飞侠16季14", url: "https://api.apinangua.com/api/xigua/13395145/index.m3u8" },
+{ num:"飞侠16季15", url: "https://api.apinangua.com/api/xigua/13395146/index.m3u8" },
+{ num:"飞侠16季16", url: "https://api.apinangua.com/api/xigua/13395147/index.m3u8" },
+{ num:"飞侠16季17", url: "https://api.apinangua.com/api/xigua/13395148/index.m3u8" },
+{ num:"飞侠16季18", url: "https://api.apinangua.com/api/xigua/13395149/index.m3u8" },
+{ num:"飞侠16季19", url: "https://api.apinangua.com/api/xigua/13395150/index.m3u8" },
+{ num:"飞侠16季20", url: "https://api.apinangua.com/api/xigua/13395151/index.m3u8" }
     ]
   },
   {
@@ -174,7 +212,7 @@ const MOVIES = [
   {
   id: 10,
   title: "寇老西儿",
-  category: "无",
+  category: "古装",
   year: 1997,
   rating: "9.2",
   desc: "该剧讲述了北宋太宗年间，杨继业率领宋军与辽军激战，因兵力不足而战败，杨继业自杀身亡。杨延昭指责潘仁美故意阻挠援兵并陷害杨家，由于案件涉及皇室和政治阴谋，审理过程充满风险和挑战。寇准因审理此案而被牵扯进高层政治斗争的故事。",
@@ -203,7 +241,7 @@ const MOVIES = [
     ]
   },
   {
-    id:11,
+  id:11,
   title: "青岛往事",
   category:"无",
   year:2015,
@@ -250,6 +288,7 @@ const MOVIES = [
 { num:38, url: "https://api.apinangua.com/api/xigua/5816738/index.m3u8" },
 { num:39, url: "https://api.apinangua.com/api/xigua/5816739/index.m3u8" },
 { num:40, url: "https://api.apinangua.com/api/xigua/5816740/index.m3u8" }
+
     ]
   },
   {
@@ -282,7 +321,7 @@ const MOVIES = [
 { num:20, url: "https://api.apinangua.com/api/xigua/4643790/index.m3u8" },
 { num:21, url: "https://api.apinangua.com/api/xigua/4643791/index.m3u8" },
 { num:22, url: "https://api.apinangua.com/api/xigua/4643792/index.m3u8" },
-{ num:23, url: "https://api.apinangua.com/api/xigua/4643793/index.m3u8" }
+{ num:23, url: "https://api.apinangua.com/api/xigua/4643793/index.m3u8" },
 
 
     ]
